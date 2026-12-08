@@ -24,6 +24,10 @@ Long description of module's purpose
         'security/ir.model.access.csv',
         'views/views.xml',
         'views/templates.xml',
+        'views/equipo_views.xml',
+        'views/marcas_views.xml',
+        'views/etiquetas_views.xml',
+        'views/prestamos_views.xml',
     ],
     # only loaded in demonstration mode
     'demo': [

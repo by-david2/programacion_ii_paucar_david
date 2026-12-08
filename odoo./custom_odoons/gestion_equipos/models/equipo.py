@@ -19,3 +19,9 @@ class Equipo(models.Model):
         ('prestado', 'Prestado'),
         ('mantenimiento', 'En mantenimiento'),
     ], string='Estado', default='disponible')
+    marca_id = fields.Many2one(
+        comodel_name='equipo.prestamos.marcas',
+        string='Marca',
+        ondelete='restrict',
+        index=True,
+    )
