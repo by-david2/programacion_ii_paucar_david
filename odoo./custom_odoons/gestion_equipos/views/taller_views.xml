@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="equipo_cliente_view_list" model="ir.ui.view">
+        <field name="name">equipo.cliente.view.list</field>
+        <field name="model">equipo.cliente</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="cedula"/>
+                <field name="telefono"/>
+                <field name="correo"/>
+                <field name="estado"/>
+            </list>
+        </field>
+    </record>
+    <record id="equipo_cliente_view_form" model="ir.ui.view">
+        <field name="name">equipo.cliente.view.form</field>
+        <field name="model">equipo.cliente</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="cedula"/>
+                            <field name="telefono"/>
+                        </group>
+                        <group>
+                            <field name="correo"/>
+                            <field name="direccion"/>
+                            <field name="estado"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_equipo_cliente" model="ir.actions.act_window">
+        <field name="name">Clientes</field>
+        <field name="res_model">equipo.cliente</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="equipo_vehiculo_view_list" model="ir.ui.view">
+        <field name="name">equipo.vehiculo.view.list</field>
+        <field name="model">equipo.vehiculo</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="placa"/>
+                <field name="cliente_id"/>
+                <field name="tipo"/>
+                <field name="estado"/>
+            </list>
+        </field>
+    </record>
+    <record id="equipo_vehiculo_view_form" model="ir.ui.view">
+        <field name="name">equipo.vehiculo.view.form</field>
+        <field name="model">equipo.vehiculo</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="placa"/>
+                            <field name="color"/>
+                            <field name="anio"/>
+                        </group>
+                        <group>
+                            <field name="tipo"/>
+                            <field name="cliente_id"/>
+                            <field name="estado"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_equipo_vehiculo" model="ir.actions.act_window">
+        <field name="name">Vehiculos</field>
+        <field name="res_model">equipo.vehiculo</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="equipo_orden_trabajo_view_list" model="ir.ui.view">
+        <field name="name">equipo.orden.trabajo.view.list</field>
+        <field name="model">equipo.orden.trabajo</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="cliente_id"/>
+                <field name="vehiculo_id"/>
+                <field name="mecanico_id"/>
+                <field name="estado"/>
+            </list>
+        </field>
+    </record>
+    <record id="equipo_orden_trabajo_view_form" model="ir.ui.view">
+        <field name="name">equipo.orden.trabajo.view.form</field>
+        <field name="model">equipo.orden.trabajo</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="cliente_id"/>
+                            <field name="vehiculo_id"/>
+                            <field name="mecanico_id"/>
+                        </group>
+                        <group>
+                            <field name="fecha_ingreso"/>
+                            <field name="fecha_entrega"/>
+                            <field name="costo"/>
+                            <field name="estado"/>
+                        </group>
+                    </group>
+                    <group><field name="descripcion"/></group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_equipo_orden_trabajo" model="ir.actions.act_window">
+        <field name="name">Ordenes de trabajo</field>
+        <field name="res_model">equipo.orden.trabajo</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="equipo_repuesto_view_list" model="ir.ui.view">
+        <field name="name">equipo.repuesto.view.list</field>
+        <field name="model">equipo.repuesto</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="codigo"/>
+                <field name="name"/>
+                <field name="categoria"/>
+                <field name="precio"/>
+                <field name="cantidad"/>
+                <field name="estado"/>
+            </list>
+        </field>
+    </record>
+    <record id="equipo_repuesto_view_form" model="ir.ui.view">
+        <field name="name">equipo.repuesto.view.form</field>
+        <field name="model">equipo.repuesto</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="codigo"/>
+                            <field name="categoria"/>
+                            <field name="precio"/>
+                        </group>
+                        <group>
+                            <field name="cantidad"/>
+                            <field name="estado"/>
+                        </group>
+                    </group>
+                    <group><field name="descripcion"/></group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_equipo_repuesto" model="ir.actions.act_window">
+        <field name="name">Repuestos</field>
+        <field name="res_model">equipo.repuesto</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_equipo_taller"
+              name="Taller"
+              parent="menu_equipo_prestamos_root"
+              sequence="20"/>
+    <menuitem id="menu_equipo_cliente"
+              name="Clientes"
+              parent="menu_equipo_taller"
+              action="action_equipo_cliente"
+              sequence="10"/>
+    <menuitem id="menu_equipo_vehiculo"
+              name="Vehiculos"
+              parent="menu_equipo_taller"
+              action="action_equipo_vehiculo"
+              sequence="20"/>
+    <menuitem id="menu_equipo_orden_trabajo"
+              name="Ordenes de trabajo"
+              parent="menu_equipo_taller"
+              action="action_equipo_orden_trabajo"
+              sequence="30"/>
+    <menuitem id="menu_equipo_repuesto"
+              name="Repuestos"
+              parent="menu_equipo_taller"
+              action="action_equipo_repuesto"
+              sequence="40"/>
+</odoo>

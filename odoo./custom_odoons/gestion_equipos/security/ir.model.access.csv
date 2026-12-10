@@ -4,3 +4,7 @@ access_equipos_prestamos_marcas,equipo.prestamos.marcas,model_equipo_prestamos_m
 access_equipo_mecanica,equipo.mecanica,model_equipo_mecanica,base.group_user,1,1,1,1
 access_equipos_prestamos_prestamo,equipo.prestamos.prestamo,model_equipo_prestamos_prestamo,base.group_user,1,1,1,1
 access_equipos_prestamos_etiquetas,equipo.prestamos.etiquetas,model_equipo_prestamos_etiquetas,base.group_user,1,1,1,1
+access_equipo_cliente,equipo.cliente,model_equipo_cliente,base.group_user,1,1,1,1
+access_equipo_vehiculo,equipo.vehiculo,model_equipo_vehiculo,base.group_user,1,1,1,1
+access_equipo_orden_trabajo,equipo.orden.trabajo,model_equipo_orden_trabajo,base.group_user,1,1,1,1
+access_equipo_repuesto,equipo.repuesto,model_equipo_repuesto,base.group_user,1,1,1,1

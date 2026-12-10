@@ -28,6 +28,7 @@ Long description of module's purpose
         'views/marcas_views.xml',
         'views/etiquetas_views.xml',
         'views/prestamos_views.xml',
+        'views/taller_views.xml',
     ],
     # only loaded in demonstration mode
     'demo': [
