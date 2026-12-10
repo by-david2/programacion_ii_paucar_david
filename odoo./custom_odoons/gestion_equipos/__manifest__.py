@@ -1,5 +1,5 @@
 {
-    'name': "equipos_prestamos",
+    'name': "Gestión de equipos",
 
     'summary': "Short (1 phrase/line) summary of the module's purpose",
 
@@ -18,6 +18,7 @@ Long description of module's purpose
 
     # any module necessary for this one to work correctly
     'depends': ['base'],
+    'application': True,
 
     # always loaded
     'data': [
