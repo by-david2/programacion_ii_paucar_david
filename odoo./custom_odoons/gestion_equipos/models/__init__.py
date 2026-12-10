@@ -4,3 +4,7 @@ from . import mecanica
 from . import models
 from . import prestamo
 from . import etiqueta
+from . import cliente
+from . import vehiculo
+from . import orden_trabajo
+from . import repuesto

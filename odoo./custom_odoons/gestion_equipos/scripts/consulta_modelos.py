@@ -75,23 +75,25 @@ for equipo in equipos:
     print('Equipo nombre', equipo.name)
     print('Equipo codigo', equipo.codigo)
  
-Equipo nombre SILLA EJECUTIVA
-Equipo codigo SILLA01
-Equipo nombre Nueva laptop
-Equipo codigo abc1
-Equipo nombre Monitor HD 4K
-Equipo codigo MON03
-Equipo nombre MONITOR LG 32 PULGADAS
-Equipo codigo LG01
+# Ejemplos de salida:
+# Equipo nombre SILLA EJECUTIVA
+# Equipo codigo SILLA01
+# Equipo nombre Nueva laptop
+# Equipo codigo abc1
+# Equipo nombre Monitor HD 4K
+# Equipo codigo MON03
+# Equipo nombre MONITOR LG 32 PULGADAS
+# Equipo codigo LG01
 
 
 for equipo in Equipo.search([], order ='name desc', limit=4, offset=0):
     print('Equipo nombre', equipo.name)
 
-Equipo nombre SILLA EJECUTIVA
-Equipo nombre Nueva laptop
-Equipo nombre Monitor HD 4K
-Equipo nombre MONITOR LG 32 PULGADAS
+# Ejemplos de salida:
+# Equipo nombre SILLA EJECUTIVA
+# Equipo nombre Nueva laptop
+# Equipo nombre Monitor HD 4K
+# Equipo nombre MONITOR LG 32 PULGADAS
 
 #Consulta útil
 #Conteo
